@@ -1,8 +1,8 @@
 
-<div align="center">
- 👋 firstName = "Bruno";</br>
- 🎂 age = 25;</br>
- 🤔 interest = ["Data Science" , "Crypto"];</br>
+<div align="left">
+ 👋 firstName = "Bruno Fernandes";</br>
+ 🎂 age = 30;</br>
+ 🤔 interest = ["Data Science" , "Data Engineering"];</br>
  📫 contact = "brunohenriquerf@hotmail.com";</br>
  🚀 console.log('This is the way!');</br>
 </div>
