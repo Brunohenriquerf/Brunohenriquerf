@@ -1,15 +1,32 @@
+# Hi, I'm Bruno Fernandes 👋
 
-<div align="left">
- 👋 firstName = "Bruno Fernandes";</br>
- 🎂 age = 30;</br>
- 🤔 interest = ["Data Science" , "Data Engineering"];</br>
- 📫 contact = "brunohenriquerf@hotmail.com";</br>
- 🚀 console.log('This is the way!');</br>
-</div>
+**Data Engineer** with ~5 years of experience designing and delivering end-to-end data pipelines, cloud data architectures, and automated analytics solutions in remote environments.
 
-</br>
-<div align="left">
-  <a href="https://github.com/Brunohenriquerf">
-  <img height="180em" src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/2c94c1fb-72e2-4933-bb73-55b09c58bd6d/diok0t2-07ef1155-85e8-4274-bd51-9577ad9486f4.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8yYzk0YzFmYi03MmUyLTQ5MzMtYmI3My01NWIwOWM1OGJkNmQvZGlvazB0Mi0wN2VmMTE1NS04NWU4LTQyNzQtYmQ1MS05NTc3YWQ5NDg2ZjQucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.fJme1st5ZQV12hdE2TFrQ5R4NeKKdgoz9dzqBoVS6mk"/>
-</div>
- 
+I work hands-on across the full data lifecycle — from automated ingestion and scalable **PySpark / Databricks** transformations to **Azure Data Factory** orchestration, **Snowflake / SQL** dimensional modeling, and executive **Power BI** semantic layers — while also leading technical deliveries and corporate data trainings.
+
+---
+
+### Core Stack
+
+| Area | Technologies |
+| :--- | :--- |
+| **Languages** | Python, SQL, PySpark |
+| **Data Engineering & Cloud** | Azure Databricks, Azure Data Factory, Delta Lake, Snowflake, Microsoft Azure |
+| **Ingestion & Automation** | REST APIs, Python Web Crawlers (Scrapy / Selenium / BeautifulSoup), Power Automate |
+| **Analytics & BI** | Microsoft Power BI (DAX / Star Schema), DuckDB, PostgreSQL, SQL Server |
+| **Engineering Practices** | Medallion Architecture (Bronze / Silver / Gold), Data Quality, Incremental Loads, Git, Docker, CI/CD |
+
+---
+
+### Featured Data Engineering Projects
+
+- **[medallion-pyspark-delta-pipeline](https://github.com/Brunohenriquerf/medallion-pyspark-delta-pipeline)** — End-to-end incremental FX rates data pipeline built with **PySpark & Delta Lake** following the **Medallion Architecture (Bronze → Silver → Gold)**, featuring watermark-based ingestion, `ROW_NUMBER()` deduplication before `MERGE INTO`, automated data quality checks, and a BI-ready star schema.
+- **[python-crawler-dimensional-dw](https://github.com/Brunohenriquerf/python-crawler-dimensional-dw)** — Production-structured **Python web crawler** (exponential-backoff retries, structured logging, Pydantic schema validation, Dockerized) feeding a **DuckDB & Snowflake-compatible dimensional Star Schema** ready for BI consumption.
+
+---
+
+### Languages & Contact
+
+- **Languages:** Portuguese (Native) · English (Fluent) · Spanish (Advanced)
+- **LinkedIn:** [linkedin.com/in/brunohenriquerf](https://www.linkedin.com/in/brunohenriquerf/)
+- **Email:** brunohenriquerf@hotmail.com
